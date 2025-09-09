@@ -10,7 +10,7 @@ const ProtectedRoute = ({ children }) => {
   } else if (login === false) {
     return <Navigate to="/login" />;
   } else {
-    <></>;
+    return <></>;
   }
 };
 

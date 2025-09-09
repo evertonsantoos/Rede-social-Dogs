@@ -20,12 +20,12 @@ const useForms = (type) => {
   const [value, setValue] = React.useState("");
   const [error, setError] = React.useState(null);
 
-  function validate(value) {
+  function validate(valueToValidate = value) {
     if (type === false) return true;
-    if (!value || value.length === 0) {
+    if (!valueToValidate || valueToValidate.length === 0) {
       setError("Preencha um valor.");
       return false;
-    } else if (types[type] && !types[type].regex.test(value)) {
+    } else if (types[type] && !types[type].regex.test(valueToValidate)) {
       setError(types[type].message);
       return false;
     } else {

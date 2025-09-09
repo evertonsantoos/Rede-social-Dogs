@@ -59,11 +59,8 @@ Feed.defaultProps = {
   user: 0,
 };
 
-Feed.PropTypes = {
-  user: PropTypes.oneOfType([
-    PropTypes.string.isRequired,
-    PropTypes.number.isRequired,
-  ]),
+Feed.propTypes = {
+  user: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
 };
 
 export default Feed;

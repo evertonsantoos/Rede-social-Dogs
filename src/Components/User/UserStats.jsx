@@ -17,7 +17,8 @@ const UserStats = () => {
 
   React.useEffect(() => {
     async function getData() {
-      const { url, options } = STATS_GET();
+      const token = window.localStorage.getItem("token");
+      const { url, options } = STATS_GET(token);
       await request(url, options);
     }
     getData();

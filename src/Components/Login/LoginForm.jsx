@@ -2,7 +2,7 @@ import React, { useContext } from "react";
 import { Link } from "react-router-dom";
 import Input from "../Forms/Input";
 import Button from "../Forms/Button";
-import useForms from "../../Hooks/useForms";
+import useForm from "../../Hooks/useForms";
 import { UserContext } from "../../UserContext";
 import Error from "../Helper/Error";
 import styles from "./LoginForm.module.css";
@@ -10,8 +10,8 @@ import stylesBtn from "../Forms/Button.module.css";
 import Head from "../Helper/Head";
 
 const LoginForm = () => {
-  const username = useForms();
-  const password = useForms();
+  const username = useForm();
+  const password = useForm();
 
   const { userLogin, error, loading } = useContext(UserContext);
 
